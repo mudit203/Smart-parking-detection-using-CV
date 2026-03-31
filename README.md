@@ -23,7 +23,7 @@ Finding parking in crowded areas is time-consuming. This system helps identify f
 ## ⚙️ Setup
 
 ```bash
-git clone https://github.com/your-username/smart-parking-detection
+git clone https://github.com/mudit203/smart-parking-detection
 cd smart-parking-detection
 pip install -r requirements.txt
 ```
@@ -62,4 +62,4 @@ Shows number of free parking slots on screen.
 
 ## 👨‍💻 Author
 
-Harsh Dhoriyani
+Mudit Sharma
